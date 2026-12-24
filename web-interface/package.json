@@ -11,7 +11,7 @@
     "build": "webpack --config webpack.prod.js"
   },
   "devDependencies": {
-    "@babel/core": "^7.16.0",
+    "@babel/core": "^7.29.21",
     "@babel/plugin-proposal-class-properties": "^7.16.0",
     "@babel/preset-react": "^7.16.0",
     "babel-loader": "^8.2.3",
@@ -30,21 +30,21 @@
     "unimported": "^1.24.0",
     "webpack": "^5.65.0",
     "webpack-cli": "^4.9.1",
-    "webpack-dev-server": "^4.7.3",
+    "webpack-dev-server": "^6.4.1",
     "webpack-manifest-plugin": "4.1.1",
     "webpack-merge": "^5.8.0"
   },
   "dependencies": {
-    "axios": "^0.25.0",
+    "axios": "^0.36.0",
     "bootstrap": "^5.0.2",
-    "dompurify": "^3.0.6",
+    "dompurify": "^3.5.0",
     "i18n-iso-countries": "^7.14.0",
     "leaflet": "^1.9.4",
     "lodash": "^4.17.21",
     "marked": "^11.0.0",
-    "moment": "^2.29.4",
+    "moment": "^2.31.0",
     "numeral": "^2.0.6",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "plotly.js": "^2.24.3",
     "react": "^18.2.0",
     "react-datepicker": "^6.2.0",
@@ -52,6 +52,6 @@
     "react-notify-toast": "^0.5.1",
     "react-plotly.js": "^2.5.1",
     "react-qr-code": "^2.0.11",
-    "react-router-dom": "^6.2.1"
+    "react-router-dom": "^7.18.8"
   }
 }
